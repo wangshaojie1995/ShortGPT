@@ -7,7 +7,7 @@ here = os.path.abspath(os.path.dirname(__file__))
 with codecs.open(os.path.join(here, "README.md"), encoding="utf-8") as fh:
     long_description = "\n" + fh.read()
 
-VERSION = '0.1.3'
+VERSION = '0.1.31'
 DESCRIPTION = 'Automating video and short content creation with AI'
 LONG_DESCRIPTION = 'A powerful tool for automating content creation. It simplifies video creation, footage sourcing, voiceover synthesis, and editing tasks.'
 
@@ -23,9 +23,8 @@ setup(
     packages=find_packages(),
     package_data={'': ['*.yaml', '*.json']},    # This will include all yaml files in package
     install_requires=[
-        'ffmpeg', 
         'python-dotenv', 
-        'openai', 
+        "openai==1.37.2", 
         'tiktoken',
         'tinydb',
         'tinymongo',
@@ -34,10 +33,9 @@ setup(
         'torch',
         'whisper-timestamped',
         'torchaudio',
-        'pillow==9.0.0',
-        'protobuf==3.20.0',
+        'pillow==10.4.0',
         'edge-tts',
-        'moviepy==1.0.3',
+        'moviepy==2.1.2',
         'progress',
         'questionary',
     ],
